@@ -1,0 +1,209 @@
+*{
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0; 
+ font-family: Arial, Helvetica, sans-serif; 
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 120px;
+    background-color: rgba(0, 0, 0, 0.785);
+    height: 12vh;
+}
+.header img{
+    width:160px;
+}
+.header-right a{
+    text-decoration: none;
+    background-color: red;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600px;
+}
+.header-right{
+    gap: 24px;
+}
+.header-right select{
+    padding: 4px 8px;
+    border-radius: 4px;
+}
+.hero-section{
+   text-align: center;
+   /* margin: 148px 200px; */
+    background-color: rgba(0, 0, 0, 0.705);
+    padding: 160px;
+    height: 88vh;   
+}
+.hero-section h1{
+    color: aliceblue;
+    font-size: 52px;
+    font-weight: 900;
+}
+.p1{
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 24px;
+    margin-top: 8px;
+     color: aliceblue;
+}
+.p2{
+    color: aliceblue;
+     margin-bottom: 12px;
+     
+}
+ .hero-section form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.hero-section form input{
+    width: 372px;
+    height: 48px;
+    padding-left: 16px;
+    background-color: rgba(0, 0, 0, 0.655);
+    border-radius: 4px;
+    color: rgb(106, 107, 108);
+    border: none;
+    font-size: 18px;
+    border: 1px solid white;
+}
+.hero-section form button
+{   width: 172px;
+    height: 52px;
+    background-color: red;
+    color: aliceblue;
+    font-size: 24px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    gap: 10px;
+    border-radius: 6px;
+    
+}
+
+.container{
+     background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/cc73e7c7-7860-4ef4-8fc8-1baf24569d2f/web/IN-en-20260126-TRIFECTA-perspective_90d714e8-acc9-4253-ab46-ca6b349c1989_large.jpg");
+
+    background-color:black;
+    height: 100vh;
+}
+
+.trending{
+    padding:30px 120px;
+    background-color: black;
+    color: white;
+}
+.trending h2{
+    font-weight: 400;
+}
+.cards{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    gap: 20px;
+}
+.card img{
+    border-radius: 8px;
+}
+.parent{
+    padding:30px 120px;
+    background-color: rgb(4, 4, 4);
+    margin: 0px 0px;
+}
+.resons{
+    display: flex;
+    justify-content: space-between;
+    color: aliceblue;
+    gap: 16px;
+}
+.parent h2{
+    font-weight: 400;
+    color: aliceblue;
+    padding-bottom: 20px;
+}
+.c1{
+    border-radius: 20px;
+    border: 4px solid rgb(7, 57, 157);
+    width: 867px;
+    height: 262px;
+    padding: 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    
+}
+.c1 svg{
+    align-self: flex-end;
+    
+}
+
+.Que{
+    background-color: black;
+    padding:30px 120px;
+    color: aliceblue;
+}
+.Que h3{
+    font-weight: 400;
+    font-size: 24px;
+}
+.que{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    margin-top: 16px;
+    gap: 8px;
+}
+.rec{
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 24px;
+    background-color: rgb(44, 43, 43);
+    border: ;
+}
+.last{
+    background-color: black;
+    padding: 48px 148px;
+    text-align: center;
+    
+}
+.last p{
+    color: aliceblue;
+    padding-bottom: 8px;
+}
+.last form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.last form input{
+    width: 482px;
+    height: 56px;
+    padding-left: 16px;
+    background-color: rgba(0, 0, 0, 0.655);
+    border-radius: 4px;
+    color: rgb(106, 107, 108);
+    border: none;
+    font-size: 18px;
+    border: 1px solid white;
+}
+.last form button
+{   width: 260px;
+    height: 56px;
+    background-color: red;
+    color: aliceblue;
+    font-size: 24px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    gap: 10px;
+    border-radius: 6px;
+}
